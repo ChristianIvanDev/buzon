@@ -1,0 +1,15 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.env*
+.terraform/
+*.tfstate*
+*.tfplan
+build/
+node_modules
+dist
+*.log
+.DS_Store
+demo/public/pyodide/
+*.tsbuildinfo
